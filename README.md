@@ -2,7 +2,7 @@
 
 A clean, dynamic student management table built with **React.js** and **Vite**. This project demonstrates core React fundamentals including list rendering with `.map()`, unique `key` props, and conditional inline styling based on student activity status.
 
-🔗 **Live Demo:** [View Deployed App](https://lambent-pastelito-1aaefd.netlify.app/) *(Replace or remove if not deployed)*
+🔗 **Live Demo:** [View Deployed App](https://lambent-pastelito-1aaefd.netlify.app/)
 
 ---
 
